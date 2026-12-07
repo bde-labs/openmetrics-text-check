@@ -1,0 +1,19 @@
+[project]
+name = "openmetrics-text-check"
+version = "0.1.0"
+description = "Validate a saved OpenMetrics 1.0 text exposition offline for framing, metadata, metric types, histograms, and exemplars."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["openmetrics", "prometheus", "metrics", "observability", "validator", "linter", "cli"]
+
+[project.scripts]
+openmetrics-text-check = "openmetrics_text_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/openmetrics-text-check"
+Repository = "https://github.com/bde-labs/openmetrics-text-check"
+Issues = "https://github.com/bde-labs/openmetrics-text-check/issues"
+
+[tool.setuptools]
+packages = ["openmetrics_text_check"]

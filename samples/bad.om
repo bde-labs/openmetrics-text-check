@@ -1,0 +1,7 @@
+# TYPE http_requests_seconds histogram
+# UNIT http_requests_seconds seconds
+http_requests_seconds_bucket{le="0.5"} 5
+http_requests_seconds_bucket{le="+Inf"} 4
+http_requests_seconds_sum 1.2
+http_requests_seconds_count 4
+# EOF
